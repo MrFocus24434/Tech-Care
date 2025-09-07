@@ -1,0 +1,193 @@
+[
+  {
+    "name": "Jessica Taylor",
+    "gender": "Female",
+    "age": 28,
+    "profile_picture": "https://fedskillstest.ct.digital/4.png",
+    "date_of_birth": "1996-08-23",
+    "phone_number": "(415) 555-1234",
+    "emergency_contact": "(415) 555-5678",
+    "insurance_type": "Sunrise Health Assurance",
+    "diagnosis_history": [
+      {
+        "month": "October",
+        "year": 2023,
+        "blood_pressure": {
+          "systolic": {
+            "value": 120,
+            "levels": "Lower than Average"
+          },
+          "diastolic": {
+            "value": 60,
+            "levels": "Lower than Average"
+          }
+        },
+        "heart_rate": {
+          "value": 60,
+          "levels": "Lower than Average"
+        },
+        "respiratory_rate": {
+          "value": 25,
+          "levels": "Normal"
+        },
+        "temperature": {
+          "value": 90.6,
+          "levels": "Normal"
+        }
+      },
+      {
+        "month": "November",
+        "year": 2023,
+        "blood_pressure": {
+          "systolic": {
+            "value": 180,
+            "levels": "Higher than Average"
+          },
+          "diastolic": {
+            "value": 100,
+            "levels": "Average"
+          }
+        },
+        "heart_rate": {
+          "value": 90,
+          "levels": "Lower than Average"
+        },
+        "respiratory_rate": {
+          "value": 30,
+          "levels": "Normal"
+        },
+        "temperature": {
+          "value": 85.6,
+          "levels": "Normal"
+        }
+      },
+      {
+        "month": "December",
+        "year": 2023,
+        "blood_pressure": {
+          "systolic": {
+            "value": 100,
+            "levels": "Lower thanAverage"
+          },
+          "diastolic": {
+            "value": 100,
+            "levels": "Average"
+          }
+        },
+        "heart_rate": {
+          "value": 120,
+          "levels": "Higher than Average"
+        },
+        "respiratory_rate": {
+          "value": 22,
+          "levels": "Normal"
+        },
+        "temperature": {
+          "value": 80.6,
+          "levels": "Normal"
+        }
+      },
+      {
+        "month": "January",
+        "year": 2024,
+        "blood_pressure": {
+          "systolic": {
+            "value": 150,
+            "levels": "Average"
+          },
+          "diastolic": {
+            "value": 150,
+            "levels": "Average"
+          }
+        },
+        "heart_rate": {
+          "value": 90,
+          "levels": "Lower than Average"
+        },
+        "respiratory_rate": {
+          "value": 35,
+          "levels": "Normal"
+        },
+        "temperature": {
+          "value": 45.6,
+          "levels": "Low"
+        }
+      },
+      {
+        "month": "February",
+        "year": 2024,
+        "blood_pressure": {
+          "systolic": {
+            "value": 120,
+            "levels": "Lower than Average"
+          },
+          "diastolic": {
+            "value": 95,
+            "levels": "Lower than Average"
+          }
+        },
+        "heart_rate": {
+          "value": 100,
+          "levels": "Lower than Average"
+        },
+        "respiratory_rate": {
+          "value": 22,
+          "levels": "Normal"
+        },
+        "temperature": {
+          "value": 65.6,
+          "levels": "Normal"
+        }
+      },
+      {
+        "month": "March",
+        "year": 2024,
+        "blood_pressure": {
+          "systolic": {
+            "value": 160,
+            "levels": "Higher than Average"
+          },
+          "diastolic": {
+            "value": 78,
+            "levels": "Lower than Average"
+          }
+        },
+        "heart_rate": {
+          "value": 78,
+          "levels": "Lower than Average"
+        },
+        "respiratory_rate": {
+          "value": 20,
+          "levels": "Normal"
+        },
+        "temperature": {
+          "value": 98.6,
+          "levels": "Normal"
+        }
+      }
+    ],
+    "diagnostic_list": [
+      {
+        "name": "Problem/Diagnosis",
+        "description": "Description",
+        "status": "Status"
+      },
+      {
+        "name": "Hypertension",
+        "description": "Chronic high blood pressure",
+        "status": "Under observation"
+      },
+      {
+        "name": "Type2 disbetes",
+        "description": "Insulin resistance and elivated blood sugar",
+        "status": "Cured"
+      },
+      {
+        "name": "Asthma",
+        "description": "Recurrent episodes of brochial construction",
+        "status": "Inactive"
+      }
+    ],
+    "lab_results": ["Blood Tests", "CT Scans", "Radiology Report", "X-rays"]
+  }
+]

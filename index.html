@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skill Test | Tech Care</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="navbar">
+        <div class="logo"><img src="./images/Skill1.png" alt="Logo"></div>
+        <div class="nav-links">
+            <a href="#"><img src="./images/over.png" alt="Overview Icon">Overview</a>
+            <a href="#"><img src="./images/patient.png" alt="Patients Icon">Patients</a>
+            <a href="#"><img src="./images/schedule.png" alt="Schedule Icon">Schedule</a>
+            <a href="#"><img src="./images/message.png" alt="Message Icon">Message</a>
+            <a href="#"><img src="./images/transaction.png" alt="Transactions Icon">Transactions</a>
+        </div>
+
+        <div class="user">
+            <span><img src="./images/dr jose.png" alt=""> Dr. Jose Simmons</span>
+            <img class="setting" src="./images/settings.png" alt=""><img class="elipsis" src="./images/Hori elipsis.png" alt="">
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="left-sidebar">
+          <h3>Patients<img src="./images/search.png" alt=""></h3>
+
+            <div class="patient"><img src="./images/emily.png" alt=""><h5>Emily Williams</h5></div>
+
+            <div class="patient"><img src="./images/ryan.png" alt=""><h5>Ryan Johnson</h5></div>
+
+            <div class="patient"><img src="./images/brandon.png" alt=""><h5>Brandon Mitchell</h5></div>
+
+            <div class="patient" id="patientJessica"></div>
+
+            <div class="patient""><img src="./images/samantha.png" alt=""><h5>Samanthan Johnson</h5></div>
+
+            <div class="patient"><img src="./images/ashley.png" alt=""><h5>Ashley Martinez</h5></div>
+
+            <div class="patient"><img src="./images/olivia.png" alt=""><h5>Olivia Brown</h5></div>
+
+            <div class="patient"><img src="./images/tyler.png" alt=""><h5>Tyler Davis</h5></div>
+
+            <div class="patient"><img src="./images/kelvin.png" alt=""><h5>Kelvin Henderson</h5></div>
+
+            <div class="patient"><img src="./images/dylan.png" alt=""><h5>Dylan Thompson</h5></div>
+
+            <div class="patient"><img src="./images/nathan.png" alt=""><h5>Nathan Evans</h5></div>
+
+            <div class="patient"><img src="./images/mike.png" alt=""><h5>Mike Nolan</h5></div>
+        </div>
+
+        <div class="main-content">
+            <h2>Diagnosis History</h2>
+            <div class="chart-container">
+                <canvas id="bloodPressureChart"></canvas>
+            </div>
+            <div class="vitals">
+                <div class="vital-card">
+                    <img src="./images/res.png" alt="Respiratory" width="40" height="40">
+                    <h4>Respiratory Rate</h4>
+                    <p id="respiratoryRate"></p>
+                    <p id="respiratoryStatus"></p>
+                </div>
+                <div class="vital-card">
+                    <img src="./images/temper.png" alt="Temperature" width="40" height="40">
+                    <h4>Temperature</h4>
+                    <p id="temperature"></p>
+                    <p id="temperatureStatus"></p>
+                </div>
+                <div class="vital-card">
+                    <img src="./images/heart.png" alt="Heart Rate" width="40" height="40">
+                    <h4>Heart Rate</h4>
+                    <p id="heartRate"></p>
+                    <p id="heartRateStatus"></p>
+                </div>
+            </div>
+            <div class="diagnosis-list">
+                <h3>Diagnostic List</h3>
+                <div class="diagnosis-item" id="diagnosisItem1">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="diagnosis-item" id="diagnosisItem2">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="diagnosis-item" id="diagnosisItem3">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <div class="diagnosis-item" id="diagnosisItem4">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-sidebar">
+            <div class="patient-info">
+                <div class="jessica"><img src="" alt="" id="patientImage"></div>
+                <h3 id="patientName"></h3>
+
+                <div class="align">
+                <img src="./images/schedule.png" alt=""><p><strong>Date of Birth:</strong><br><span id="dob"></span></p>
+                <img src="./images/gender.png" alt=""><p><strong>Gender:</strong><br><span id="gender"></span></p>
+                <img src="./images/contact.png" alt=""><p><strong>Contact:</strong><br><span id="phone"></span></p>
+                <img src="./images/contact.png" alt=""><p><strong>Emergency Contacts:</strong><br><span id="emergencyContact"></span></p>
+                <img src="./images/insurance.png" alt=""><p><strong>Insurance Provider:</strong> 
+                </div>
+                
+                <span id="insurance"></span></p>
+                <button>Show All Information</button>
+            </div>
+            <div class="lab-results">
+                <h3>Lab Results</h3>
+                <div class="result-item" id="labResult1"></div>
+                <div class="result-item" id="labResult2"></div>
+                <div class="result-item" id="labResult3"></div>
+                <div class="result-item" id="labResult4"></div>
+            </div>
+        </div>
+    </div>
+
+  
+    <script src="app.js"></script>
+</body>
+</html>

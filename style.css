@@ -1,0 +1,212 @@
+body { 
+  font-family: Arial, sans-serif; 
+  margin: 0; 
+  padding: 0; 
+  background: #f5f5f5;
+}
+
+.navbar { 
+  display: flex;
+  margin: 10px;
+  justify-content: 
+  space-between; 
+  align-items: center; 
+  padding: 10px 20px; 
+  background: #fff; 
+  border-bottom: 1px solid #ddd;
+  border-radius: 25px;
+}
+
+.navbar .nav-links a { 
+  margin: 0 15px;
+  font-size: 15px;
+  text-decoration: none; 
+  color: #333; 
+}
+
+.navbar .nav-links img {
+  padding-right: 5px;
+  height: 10px;
+  width: 10px;
+}
+
+.navbar .nav-links a:nth-child(2) {
+  background: #01F0D0;
+  padding: 5px;
+  border-radius: 50px;
+}
+
+.user {
+  padding-right: 25px;
+}
+
+.user .setting {
+  height: 15px;
+  width: 15px;
+  margin-left: 20px;
+}
+
+.user .elipsis {
+  height: 15px;
+  width: 3px;
+}
+
+.user img {
+  padding: 0 5px;
+  height: 25px;
+  width: 25px;
+}
+        
+.container { 
+  display: flex; 
+  height: calc(100vh - 60px);
+  margin-top: 10px; 
+}
+
+.left-sidebar { 
+  width: 20%; 
+  background: #fff; 
+  padding: 20px; 
+  border-right: 1px solid #ddd; 
+  overflow-y: auto; 
+}
+
+.left-sidebar h3 img {
+  float: right;
+  margin-top: 5px;
+}
+
+.left-sidebar .patient { 
+  display: flex; 
+  -items: center; 
+  padding: 10px; 
+  margin-bottom: 10px;
+  border-radius: 5px; 
+}
+
+.left-sidebar img i {
+  align-content: flex-end;
+}
+
+.left-sidebar .patient:nth-child(5) {
+  background: #D8FCF7;
+}
+
+.left-sidebar .patient img { 
+  width: 40px; 
+  height: 40px; 
+  border-radius: 50%; 
+  margin-right: 10px;
+  margin-top: 10px;
+}
+
+.main-content { 
+  width: 60%; 
+  padding: 20px; 
+  background: #fff; 
+}
+
+.chart-container { 
+  background: #F4F0FE;
+  height: 200px; 
+  margin-bottom: 20px; 
+}
+
+.vitals { 
+  display: flex; 
+  justify-content: space-between; 
+}
+
+.vitals img {
+  height: 70px;
+  width: 70px;
+}
+
+.vital-card:first-child { 
+  flex: 1; 
+  margin: 0 10px; 
+  padding: 20px; 
+  background: #E0F3FA; 
+  text-align: center; 
+  border-radius: 10px; 
+}
+
+.vital-card:nth-child(2) { 
+  flex: 1; 
+  margin: 0 10px; 
+  padding: 20px; 
+  background: #FFE6E9; 
+  text-align: center; 
+  border-radius: 10px; 
+}
+
+.vital-card:nth-child(3) { 
+  flex: 1; 
+  margin: 0 10px; 
+  padding: 20px; 
+  background: #FFE6F1; 
+  text-align: center; 
+  border-radius: 10px; 
+}
+
+.diagnosis-list { 
+  background: #C8CCD41A;
+  margin-top: 20px; 
+  border-radius: 30px;
+}
+
+.diagnosis-item { 
+  display: flex; 
+  justify-content: space-between; 
+  padding: 10px; 
+  background: #f9f9f9; 
+  margin-bottom: 5px; 
+  border-radius: 5px; 
+}
+
+.right-sidebar { 
+  width: 20%; 
+  background: #fff; 
+  padding: 20px; 
+  border-left: 1px solid #ddd; 
+}
+
+.right-sidebar .patient-info { 
+  text-align: center; 
+}
+
+.right-sidebar button {
+  background: #01F0D0;
+  cursor: pointer;
+  padding: 10px;
+  border: none;
+  border-radius: 50px;
+}
+
+.right-sidebar .patient-info .jessica img { 
+  width: 100px; 
+  height: 100px; 
+  border-radius: 50%; 
+}
+
+.right-sidebar .patient-info .align img {
+  float: left;
+  width: 30px; 
+  height: 30px;
+}
+
+.right-sidebar .patient-info .align p {
+  text-align: justify;
+  padding-top: 5px;
+}
+
+.right-sidebar .lab-results { 
+  margin-top: 20px; 
+}
+
+.lab-results .result-item { 
+  padding: 10px; 
+  background: #f0f0f0; 
+  margin-bottom: 5px; 
+  border-radius: 5px; 
+}
